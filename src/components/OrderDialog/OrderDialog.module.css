@@ -1,0 +1,7 @@
+.dialog { width: min(550px, calc(100% - 32px)); max-width: none; border: 0; border-radius: 12px; background: var(--green); color: white; padding: clamp(22px, 2.78vw, 40px); }
+.dialog::backdrop { background: rgba(0, 0, 0, .52); }
+.heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+.heading h2 { font-size: clamp(23px, 3vw, 40px); }
+.heading button { border: 0; border-radius: 5px; background: transparent; color: white; font-size: 32px; line-height: 1; }
+.heading button:focus-visible { outline-color: white; }
+.dialog p + p { margin-top: 12px; }

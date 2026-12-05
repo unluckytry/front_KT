@@ -1,0 +1,6 @@
+.price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px; }
+.price strong { font-size: clamp(24px, 2.78vw, 40px); line-height: 1; font-weight: 650; }
+.price del { color: var(--muted); font-size: clamp(14px, 1.39vw, 20px); }
+.large strong { font-size: clamp(44px, 5.55vw, 80px); }
+.large del { font-size: clamp(24px, 2.78vw, 40px); }
+.badge { align-self: flex-start; background: var(--green); color: #fff; border-radius: 6px; padding: 5px 9px; font-size: clamp(14px, 1.39vw, 20px); font-weight: 650; }

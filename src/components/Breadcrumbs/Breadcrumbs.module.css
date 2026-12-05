@@ -1,0 +1,7 @@
+.trail { margin-bottom: clamp(20px, 2.78vw, 40px); }
+.trail ol { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 0; list-style: none; padding: 0; margin: 0; }
+.trail li { display: flex; align-items: center; font-size: 14px; }
+.trail li + li::before { content: ''; width: 14px; border-top: 1px solid var(--line); }
+.trail a, .trail span { padding: 7px 12px; border: 1px solid var(--line); border-radius: 6px; }
+.trail a { color: var(--muted); }
+.trail a:hover { color: var(--green-dark); }

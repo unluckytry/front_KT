@@ -1,0 +1,14 @@
+.form { display: grid; gap: 16px; }
+.field { display: grid; gap: 5px; position: relative; }
+.field label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.field input, .submit { width: 100%; }
+.field input { min-height: 54px; border-radius: 6px; border: 1px solid var(--line); background: white; padding: 12px 20px; font-size: clamp(15px, 1.39vw, 20px); }
+.field input[aria-invalid='true'] { border-color: #a02e23; }
+.field span, .error { color: #a02e23; font-size: 14px; }
+.promo { color: white; }
+.promo .field input { background: transparent; color: white; border-color: #fff; }
+.promo .field input::placeholder { color: #fff; opacity: .95; }
+.promo .field input:focus-visible { outline-color: white; }
+.promo .field span, .promo .error { color: #fff0bc; }
+.promo .submit { background: white; color: var(--ink); }
+.promo .submit:hover:not(:disabled) { background: var(--ink); color: white; }

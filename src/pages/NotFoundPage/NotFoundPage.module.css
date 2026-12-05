@@ -1,0 +1,4 @@
+.page { display: grid; justify-items: center; gap: 18px; text-align: center; padding-block: 20px; }
+.code { display: flex; align-items: center; gap: 12px; color: var(--green); font-size: clamp(95px, 18vw, 210px); font-weight: 750; line-height: .85; }
+.code img { width: .64em; }
+.page p { color: var(--muted); }

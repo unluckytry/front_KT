@@ -1,0 +1,7 @@
+.filters, .group { display: flex; align-items: center; flex-wrap: wrap; }
+.filters { gap: 16px clamp(20px, 2.78vw, 40px); margin-bottom: clamp(24px, 2.78vw, 40px); }
+.group { gap: clamp(8px, 1.11vw, 16px); font-weight: 650; font-size: clamp(15px, 1.39vw, 20px); }
+.group input:not([type='checkbox']), .group select { padding: 8px 12px; min-height: 36px; border: 1px solid var(--line); border-radius: 6px; background: white; font-size: 15px; }
+.group input:not([type='checkbox']) { width: 105px; }
+.group input[type='checkbox'] { width: 22px; height: 22px; accent-color: var(--green); margin: 0; }
+@media (max-width: 475px) { .group input:not([type='checkbox']) { width: 82px; } }

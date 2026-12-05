@@ -1,0 +1,5 @@
+.quantity { display: inline-grid; grid-template-columns: 48px minmax(36px, auto) 48px; height: 54px; border: 1px solid var(--line); border-radius: 6px; }
+.quantity button { border: 0; border-radius: 5px; background: white; font-size: 27px; line-height: 1; color: var(--muted); }
+.quantity button:hover:not(:disabled) { background: var(--surface); color: var(--ink); }
+.quantity output { display: grid; place-items: center; border-inline: 1px solid var(--line); padding-inline: 8px; font-weight: 650; }
+@media (max-width: 540px) { .quantity { grid-template-columns: 36px minmax(30px, auto) 36px; height: 42px; } }

@@ -1,0 +1,1 @@
+.message { display: grid; justify-items: start; gap: 16px; min-height: 130px; align-content: center; color: var(--muted); }

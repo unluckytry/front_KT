@@ -1,0 +1,12 @@
+.card { min-width: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: white; }
+.media { position: relative; background: #fff; border-bottom: 1px solid var(--line); aspect-ratio: 1.1; }
+.imageLink, .media img { display: block; height: 100%; width: 100%; }
+.media img { object-fit: contain; }
+.discount { position: absolute; top: 14px; right: 14px; padding: 4px 8px; border-radius: 6px; color: white; background: var(--green); font-size: clamp(13px, 1.39vw, 20px); font-weight: 650; pointer-events: none; }
+.add { position: absolute; left: 14px; right: 14px; bottom: 14px; min-height: 45px; padding: 8px; opacity: 0; transition: opacity .18s, background-color .18s; }
+.card:hover .add, .card:focus-within .add { opacity: 1; }
+.info { display: grid; gap: 16px; padding: clamp(13px, 2.22vw, 32px); }
+.title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: clamp(15px, 1.39vw, 20px); }
+.title:hover { color: var(--green-dark); }
+@media (hover: none), (max-width: 850px) { .add { opacity: 1; } }
+@media (max-width: 500px) { .add { left: 7px; right: 7px; bottom: 7px; min-height: 33px; font-size: 11px; } .info { gap: 10px; } }
